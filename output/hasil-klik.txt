@@ -1,0 +1,24 @@
+════════════════════════════════════════════════════════════
+  HASIL KLIK — AJUKAN PERMOHONAN
+  Waktu Klik: 11/06/2026, 21.22.17 WIB
+════════════════════════════════════════════════════════════
+
+URL Formulir:
+  http://localhost:3000/permohonan/formulir/cc665483-f8c0-472d-bd14-7f6412c41950
+
+────────────────────────────────────────────────────────────
+Cookies:
+  - session_id = 567fc4aced2cbb20ad62f56c4ceddc39
+  - permohonan_id = cc665483-f8c0-472d-bd14-7f6412c41950
+  - submitted_at = 2026-06-11T14%3A22%3A17.697Z
+
+────────────────────────────────────────────────────────────
+LocalStorage:
+  - formulir_url = http://localhost:3000/permohonan/formulir/cc665483-f8c0-472d-bd14-7f6412c41950
+  - permohonan_id = cc665483-f8c0-472d-bd14-7f6412c41950
+  - submitted_at = 2026-06-11T14:22:17.701Z
+
+────────────────────────────────────────────────────────────
+Screenshot: screenshot-formulir.png
+
+════════════════════════════════════════════════════════════
