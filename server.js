@@ -17,6 +17,7 @@ const DURATION_MINUTES = parseInt(process.env.BUTTON_DURATION_MINUTES || '10', 1
 const TIMEZONE = process.env.TIMEZONE || 'Asia/Jakarta';
 const BUTTON_DELAY_SECONDS = parseInt(process.env.BUTTON_DELAY_SECONDS || '0', 10);
 const TRIGGER_VISIBLE_DURATION_SECONDS = parseInt(process.env.TRIGGER_VISIBLE_DURATION_SECONDS || '60', 10);
+const BUTTON_TEXT = process.env.BUTTON_TEXT || 'Ajukan Permohonan';
 
 // ── Dynamic Trigger State ──────────────────────────────────────
 // Mutable state that allows the button to be triggered dynamically.
@@ -312,15 +313,15 @@ function buildMainPage({ isVisible, currentTime, windowStart, windowEnd, nextWin
     ? `
       <div class="button-container pulse-glow">
         <form action="/api/ajukan" method="POST">
-          <button type="submit" id="btn-ajukan" class="btn-ajukan" title="Ajukan Permohonan WHV">
-            Ajukan Permohonan
+          <button type="submit" id="btn-ajukan" class="btn-ajukan" title="${BUTTON_TEXT}">
+            ${BUTTON_TEXT}
           </button>
         </form>
         <p class="window-info">⏰ Tombol tersedia sampai jam <strong>${windowEnd} WIB</strong></p>
       </div>`
     : `
       <div class="countdown-container">
-        <p class="waiting-text">⏳ Tombol "Ajukan Permohonan" belum tersedia</p>
+        <p class="waiting-text">⏳ Tombol "${BUTTON_TEXT}" belum tersedia</p>
         <p class="schedule-info">Jadwal: Setiap hari jam <strong>${windowStart} – ${windowEnd} WIB</strong></p>
         <div class="countdown-box">
           <span class="countdown-label">Muncul dalam</span>

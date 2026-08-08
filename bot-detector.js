@@ -24,7 +24,7 @@ config();
 
 const TARGET_URL = process.env.TARGET_URL || 'http://localhost:3000';
 const POLL_INTERVAL_MS = parseInt(process.env.POLL_INTERVAL_MS || '500', 10);
-const BUTTON_TEXT = 'Ajukan Permohonan';
+const BUTTON_TEXT = process.env.BUTTON_TEXT || 'Ajukan Permohonan';
 const OUTPUT_DIR = path.join(__dirname, 'output');
 const RESULT_FILE = path.join(OUTPUT_DIR, 'hasil-klik.txt');
 const SCREENSHOT_FILE = path.join(OUTPUT_DIR, 'screenshot-formulir.png');

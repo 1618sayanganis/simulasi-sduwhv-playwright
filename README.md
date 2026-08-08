@@ -124,6 +124,7 @@ Screenshot: screenshot-formulir.png
 | `TRIGGER_VISIBLE_DURATION_SECONDS` | `60` | Durasi default tombol visible setelah trigger (detik) |
 | `TARGET_URL` | `http://localhost:3000` | URL yang dipantau Bot B |
 | `POLL_INTERVAL_MS` | `500` | Interval polling Bot B (ms) |
+| `BUTTON_TEXT` | `Ajukan Permohonan` | Teks tombol yang dicari Bot B & dirender Bot A |
 
 ---
 
